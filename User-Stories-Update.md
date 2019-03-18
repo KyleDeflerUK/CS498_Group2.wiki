@@ -32,3 +32,12 @@ The app needs to provide the user with a list of possible destinations to add to
 
 **Update:** The list of destination was centered around Lexington and includes 60 entries of restaurants, bars, and fun activities. Information included the name, type of establishment, and address. This has been formatted for use as a Java file in the Android application.
 
+## 9: Side Bar
+
+Priority: 3
+
+Units (Story Points): 10
+
+A side bar that contains history, settings, and options on a separate menu.
+
+**Update:** This story point is half done. The graphic interface of the side bar is working and can be accessed with a side swipe of the screen. Work to be done includes creating links to the new pages in the application.
