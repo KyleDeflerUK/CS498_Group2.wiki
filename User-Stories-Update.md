@@ -32,7 +32,7 @@ The app needs to provide the user with a list of possible destinations to add to
 
 **Update:** The list of destination was centered around Lexington and includes 60 entries of restaurants, bars, and fun activities. Information included the name, type of establishment, and address. This has been formatted for use as a Java file in the Android application.
 
-## 9: Side Bar
+## 9: Story Title: Side Bar
 
 Priority: 3
 
