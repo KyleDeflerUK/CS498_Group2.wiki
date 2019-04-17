@@ -1,19 +1,5 @@
-Welcome to the CS498_Group2 wiki!
+# Welcome to the CS498_Group2 wiki!
 
-Project Proposal
+Group Members: Joe Clements, Adrian Carideo, Kendall Conley, Kyle Defler  
 
-CS 498, Group 2
-
-Kyle Defler, Joe Clements, Adrian Carideo, Kendall Conley
-
-2/1/2019
-
-Overview: Android App that creates a randomly generated “night out” for users. This would take into account the user’s location, activity preferences, and budget to create an instant itinerary for a fun group hang-out.
-	
-Our mobile application plans to employ several existing APIs that will handle geolocation services. 
-As far as languages are concerned, our group plans to use mainly Java, with some web integration possibly including Javascript or Python. We will be sending JSON requests to an online database. 
-We will be using a combination of development environments/text editors including IntelliJ and Android Studio.
-
-Our team is most comfortable with programming in Java. Since we are developing an android mobile application, this will help flatten the learning curve for the project’s development deadlines. Learning Android Studio will a slightly time consuming endeavor as most group members have limited experience on this platform. 
-We have all lived in Lexington for at least 4 years, and will have a breadth of life experiences around town to use as app recommendations.
-The only foreseeable risks our group has discussed are the availability in individual schedules, possible underestimations of complexity in certain API integrations and inexperience with integrating code in a team environment.
+This is the wiki for the "Night Out" Android application. In the side bar, you can find all of our meeting notes, User Stories and updates on those stories throughout the semester, and the original project proposal. The Git Repository has all the necessary files to run the application in Android Studio and create the .APK to run on almost any modern Android device. It also contains the final presentation slides.
